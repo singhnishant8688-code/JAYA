@@ -32,4 +32,4 @@ JAYA follows a modular architecture consisting of:
 Currently under development.
 To build a personal AI agent that can understand natural language, remember useful context, assist with everyday tasks, and interact with the Windows operating system through secure, permission-controlled automation.
 JAYA uses permission-based execution for sensitive system operations. API credentials and personal data must remain outside the public repository.
-To be determined.
+
