@@ -1,6 +1,6 @@
 # JAYA
 Personal AI Laptop Assistant
-Your Personal Intelligent Desktop Agent.
+
 
 JAYA is a hybrid AI-powered Windows desktop assistant designed to interact with users through both voice and text. It combines cloud-based AI reasoning with local AI models to provide intelligent assistance, desktop automation, contextual memory, and productivity tools.
 - Voice and text interaction
